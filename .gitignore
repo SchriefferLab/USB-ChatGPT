@@ -1,0 +1,10 @@
+*.exe
+*.dll
+*.log
+*.pdb
+*.lib
+*.obj
+__pycache__/
+.zig-cache/
+*.user
+*.zip
