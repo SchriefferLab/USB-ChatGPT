@@ -2,6 +2,12 @@
 
 电脑同时连接有线网络和手机 USB 共享时，让指定的 ChatGPT 和 Codex 程序通过手机上的 HTTP 代理联网，其他应用继续使用系统原有的网络设置。
 
+**[下载 Windows 64 位正式版 1.4（ZIP）](https://github.com/Schrieffer123/USB-ChatGPT/releases/download/v1.4/USB-ChatGPT-1.4-Windows-x64.zip)** · [放大查看图解](guide.png)
+
+解压后运行 USB-ChatGPT-local.exe。规则跨重启生效，卸载前先撤销。以下为操作示意图。
+
+![四步使用与恢复指南](guide.png)
+
 这是一个第三方 Windows 工具。它按程序路径限制出站连接，不能隔离整台电脑，也不能保证其他应用始终走有线网络。
 
 > 启用后，防火墙规则在退出程序或重启电脑后仍然有效。卸载、移动程序或换回旧版前，请先撤销隔离。
