@@ -1,8 +1,24 @@
-# USB Link 2.0 · Windows 图形版
+# USB Link · Windows 网络分流
+
+## 为什么开发 USB Link
+
+我希望电脑能一边通过网线或 Wi-Fi 访问日常网站和局域网资源，一边让 ChatGPT 等需要代理的应用单独走手机流量。这样，电脑就不必通过当前的有线网络或 Wi-Fi 直接建立到远端代理节点的连接，也不必为了一个应用切换整台电脑的网络。
+
+在手机使用移动数据、USB 共享正常且选中「GPT 专用」时，匹配的请求先通过 USB 到达手机，再由手机上的代理应用按规则转发。比如电脑可以继续通过网线访问实验室的文件服务器，同时用手机流量连接 ChatGPT。
+
+**请注意网络边界。** 手机如果仍在使用同一 Wi-Fi，流量仍可能经过该网络。USB 断开后可能回退到有线直连，应用自带网络栈、DNS 和 UDP 也可能不遵循系统代理。USB Link 不保证流量不可见或完全隔离，请遵守所在网络的使用规定。
+
+## 下载与版本
+
+- [USB Link 1.5.2 · Windows x64 单文件版](https://github.com/SchriefferLab/USB-ChatGPT/releases/tag/v1.5.2) 支持托盘、Skydive 转发和云服务诊断。[源码和使用说明](usb-link-1.5.2/)
+- [Flow 1.0.4 · Android ARM64](https://github.com/SchriefferLab/Flow/releases/tag/v1.0.4) 可作为手机端。打开系统 USB 网络共享，再开启 Flow 的「网络共享 → USB Link · 免密」。只连接可信电脑，无需 USB 调试或额外脚本。
+- 1.5.2 和 2.0.0 是不同版本，请勿同时运行。下文介绍 2.0.0。
+
+## USB Link 2.0 · Windows 图形版
 
 让 ChatGPT 桌面应用和网页通过手机 USB 共享的 HTTP 代理连接网络，同时保留电脑的有线连接。支持直连、GPT 专用和全局系统代理，界面显示网卡状态、自动切换和代理检测。
 
-**[下载 Windows x64 正式版 ZIP](https://github.com/Schrieffer123/USB-ChatGPT/releases/download/v2.0.0/USB-Link-2.0.0-Windows-x64.zip)** · [发布记录](https://github.com/Schrieffer123/USB-ChatGPT/releases/tag/v2.0.0)
+**[下载 Windows x64 正式版 ZIP](https://github.com/SchriefferLab/USB-ChatGPT/releases/download/v2.0.0/USB-Link-2.0.0-Windows-x64.zip)** · [发布记录](https://github.com/SchriefferLab/USB-ChatGPT/releases/tag/v2.0.0)
 
 ## 快速开始
 
@@ -36,4 +52,4 @@
 
 在 Windows x64 和 Python 3.13 环境下进入 [usb-link](usb-link/) 并运行 Build.cmd。构建产物位于 dist 目录。运行 USB-Link.exe --selftest 可执行无网络切换的资源及子进程自检。
 
-[旧版 1.4 文档](docs/guard-1.4.md) · [旧版发布](https://github.com/Schrieffer123/USB-ChatGPT/releases/tag/v1.4) · [MIT 许可证](LICENSE)
+[旧版 1.4 文档](docs/guard-1.4.md) · [旧版发布](https://github.com/SchriefferLab/USB-ChatGPT/releases/tag/v1.4) · [MIT 许可证](LICENSE)
