@@ -10,9 +10,10 @@
 
 ## 下载与版本
 
-- [USB Link 1.5.2 · Windows x64 单文件版](https://github.com/SchriefferLab/USB-ChatGPT/releases/tag/v1.5.2) 支持托盘、Skydive 转发和云服务诊断。[源码和使用说明](usb-link-1.5.2/)
+- **USB Link 1.5.3 · Windows x64 托盘版**　[下载 EXE](https://github.com/SchriefferLab/USB-ChatGPT/releases/download/v1.5.3/USB-Link-1.5.3.exe) · [下载 ZIP](https://github.com/SchriefferLab/USB-ChatGPT/releases/download/v1.5.3/USB-Link-1.5.3-Windows-x64.zip) · [发布记录与校验文件](https://github.com/SchriefferLab/USB-ChatGPT/releases/tag/v1.5.3) · [源码和使用说明](usb-link-1.5.3/)
+- 点击窗口右上角的 **×** 会收至托盘，代理保持运行。右键托盘图标选择 **退出**，窗口和图标立即隐藏，程序在后台还原设置。清理失败时控制台会重新显示并提示原因。
 - [Flow 1.0.4 · Android ARM64](https://github.com/SchriefferLab/Flow/releases/tag/v1.0.4) 可作为手机端。打开系统 USB 网络共享，再开启 Flow 的「网络共享 → USB Link · 免密」。只连接可信电脑，无需 USB 调试或额外脚本。
-- 1.5.2 和 2.0.0 是不同版本，请勿同时运行。下文介绍 2.0.0。
+- 升级前请保存工作并完全退出旧版。[上一版 1.5.2](https://github.com/SchriefferLab/USB-ChatGPT/releases/tag/v1.5.2) 和 1.5.3 属于托盘版系列，请勿与下方的 2.0.0 同时运行。
 
 ## USB Link 2.0 · Windows 图形版
 
